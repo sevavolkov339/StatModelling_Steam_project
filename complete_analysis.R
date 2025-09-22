@@ -1,8 +1,3 @@
-#steam games analysis for applied statistical modelling assignment
-#student: [your name]
-#course: applied statistical modelling
-#date: december 2024
-
 #load libraries
 library(tidyverse)
 library(ggplot2)
